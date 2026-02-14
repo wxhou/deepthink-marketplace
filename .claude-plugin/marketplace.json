@@ -1,0 +1,21 @@
+{
+  "name": "deepthink-marketplace",
+  "owner": {
+    "name": "wxhou",
+    "email": "your-email@example.com"
+  },
+  "metadata": {
+    "description": "A marketplace for deepthink skill - triggers deep thinking before answering",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "deepthink",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wxhou/deepthink.git"
+      },
+      "description": "Deep thinking skill using sequentialthinking MCP - helps avoid superficial answers by analyzing problems thoroughly first. Use /deepthink or /think to invoke."
+    }
+  ]
+}
